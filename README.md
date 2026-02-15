@@ -9,3 +9,19 @@
 2) Программа должна восстанавливать данные при переворачивании экрана
 3) В программе должна отображаться картинка с заданием
 4) Необходимо программно блокировать кнопку расчета при невведенных данных
+
+<img width="581" height="152" alt="image" src="https://github.com/user-attachments/assets/35afda52-b0b5-4ad2-9dc2-1d34ca81d65c" />
+
+Результаты выполнения программы (Рисунок 1 – 4):
+
+ <img width="542" height="1111" alt="image" src="https://github.com/user-attachments/assets/aea18591-e4d3-45ad-bba6-a021f1e59e8a" />
+Рисунок 1 – Обновленный вид программы
+
+ <img width="974" height="440" alt="image" src="https://github.com/user-attachments/assets/ae5f639f-f7d2-4256-a06a-011152994a4a" />
+Рисунок 2 – Горизонтальная разметка программы
+
+<img width="974" height="444" alt="image" src="https://github.com/user-attachments/assets/e1336918-f220-4086-b7bd-9fd3ce1517bf" />
+Рисунок 3 – Выполнение расчетов в горизонтальной ориентации
+
+ <img width="498" height="1059" alt="image" src="https://github.com/user-attachments/assets/f37fee19-b1e4-4d34-9698-b8322d6aaed6" />
+Рисунок 4 – Поворот экрана с сохранением введенных данных
