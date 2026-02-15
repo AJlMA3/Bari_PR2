@@ -14,14 +14,14 @@
 
 Результаты выполнения программы (Рисунок 1 – 4):
 
- <img width="542" height="1111" alt="image" src="https://github.com/user-attachments/assets/aea18591-e4d3-45ad-bba6-a021f1e59e8a" />
-Рисунок 1 – Обновленный вид программы
+#### Рисунок 1 – Обновленный вид программы (вертикальная)
+<img src="https://github.com/user-attachments/assets/aea18591-e4d3-45ad-bba6-a021f1e59e8a" width="300" />
 
- <img width="974" height="440" alt="image" src="https://github.com/user-attachments/assets/ae5f639f-f7d2-4256-a06a-011152994a4a" />
-Рисунок 2 – Горизонтальная разметка программы
+#### Рисунок 2 – Горизонтальная разметка программы
+<img src="https://github.com/user-attachments/assets/ae5f639f-f7d2-4256-a06a-011152994a4a" width="500" />
 
-<img width="974" height="444" alt="image" src="https://github.com/user-attachments/assets/e1336918-f220-4086-b7bd-9fd3ce1517bf" />
-Рисунок 3 – Выполнение расчетов в горизонтальной ориентации
+#### Рисунок 3 – Выполнение расчетов (горизонтальная)
+<img src="https://github.com/user-attachments/assets/e1336918-f220-4086-b7bd-9fd3ce1517bf" width="500" />
 
- <img width="498" height="1059" alt="image" src="https://github.com/user-attachments/assets/f37fee19-b1e4-4d34-9698-b8322d6aaed6" />
-Рисунок 4 – Поворот экрана с сохранением введенных данных
+#### Рисунок 4 – Поворот экрана с сохранением данных
+<img src="https://github.com/user-attachments/assets/f37fee19-b1e4-4d34-9698-b8322d6aaed6" width="300" />
