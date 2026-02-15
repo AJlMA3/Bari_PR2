@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    android:stretchColumns="*">
+
+    <TableRow>
+        <ImageView
+            android:id="@+id/imgTask"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:layout_span="2"
+            android:src="@drawable/task_v8" />
+        <TextView
+            android:layout_gravity="center_vertical"
+            android:text="Вариант 8"
+            android:textSize="16sp" />
+    </TableRow>
+
+    <TableRow android:layout_marginTop="4dp">
+        <EditText android:id="@+id/editA" android:hint="a" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/editB" android:hint="b" android:inputType="numberDecimal" />
+        <EditText android:id="@+id/editX" android:hint="x" android:inputType="numberDecimal" />
+    </TableRow>
+
+    <TableRow android:layout_marginTop="8dp">
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_span="3"
+            android:enabled="false"
+            android:text="Рассчитать y" />
+    </TableRow>
+
+    <TableRow android:layout_marginTop="8dp">
+        <LinearLayout
+            android:layout_span="3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Результат: "
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#FF0000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </TableRow>
+
+</TableLayout>
